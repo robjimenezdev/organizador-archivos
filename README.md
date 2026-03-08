@@ -1,4 +1,4 @@
-# 🗂️ File Organizer
+# FILE ORGANIZER v.1.0
 
 Automatizador de archivos en Python con menú interactivo en consola.
 
@@ -26,7 +26,7 @@ Se abrirá un menú interactivo en la consola donde podrás elegir la operación
 
 ```
 ╔═══════════════════════════════════════════════════╗
-║          🗂️  FILE ORGANIZER  v1.0                 ║
+║              FILE ORGANIZER  v1.0                 ║
 ║       Automatizador de archivos en Python         ║
 ╚═══════════════════════════════════════════════════╝
 
