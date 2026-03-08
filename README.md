@@ -74,4 +74,5 @@ file_organizer/
 
 ## Autor
 
-Desarrollado como proyecto de práctica — Python + GitHub
+Desarrollado como proyecto de práctica (Python + GitHub)
+por Roberto Jiménez Parra
